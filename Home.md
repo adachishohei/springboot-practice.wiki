@@ -42,3 +42,8 @@ lsof -i:80
 lsof -i:8080
 lsof -i:3306
 ```
+
+[TIPS]
+
+- Kitematicをインストールしてると、便利な場面もあるかと思うので、お好みでインストールしておいてください
+docker for macの環境設定(preferences)を開き、 Kitematicを選択すれば、Installできるかと思います
