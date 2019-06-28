@@ -33,4 +33,12 @@ docker for macの環境設定(preferences)を開き、Advanceタブを開き、 
 <img width="498" alt="docker-3" src="https://user-images.githubusercontent.com/41992406/60310270-0da70980-998d-11e9-8803-f05313155a69.png">
 
 
-3. 競合するポートを閉鎖
+3. 競合するポートを閉鎖(こちらは、開始前で大丈夫です)
+
+今回使用するポートは、 Javaの人は、「8080, 3306」、PHPの人は、「80, 3306」なので、それが空いていることを確認してください
+
+```
+lsof -i:80
+lsof -i:8080
+lsof -i:3306
+```
