@@ -27,6 +27,7 @@ docker for macの環境設定(preferences)を開き、File Sharingタブを開�
 <img width="735" alt="docker-2" src="https://user-images.githubusercontent.com/41992406/60310266-0bdd4600-998d-11e9-9b5b-61352d1cd798.png">
 
 
+
 docker for macの環境設定(preferences)を開き、Advanceタブを開き、 memoryを4Gくらいにしておいてください
 
 <img width="498" alt="docker-3" src="https://user-images.githubusercontent.com/41992406/60310270-0da70980-998d-11e9-8803-f05313155a69.png">
