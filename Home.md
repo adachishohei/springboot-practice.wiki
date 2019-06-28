@@ -1,14 +1,31 @@
-**目次**
+### 事前準備
 
-- 今日のゴール
-- Dockerとは
-- 仮装技術とは
-- Dockerと仮装技術の違い
-- Dockerを選ぶ場面
-- 準備
-- Dockerfileの作り方
-- Dockerをbuild
-- Dockerの実行
-- docker-composeとは
-- docker-compose.ymlの作り方
-- docker-composeの実行
+**前提**
+
+以降の説明は、リポジトリを「/develop/project」配下に置いてある前提の説明です！
+別の場所に置いている方は、適宜読み替えてください
+
+
+1. フォーク
+
+2. Dockerのインストール
+
+docker for Macをインストールします
+
+```
+$ brew cask install docker
+```
+
+docker for macの環境設定(preferences)を開き、File Sharingタブを開き、 ＋ボタンから「/develop/projects/」を追加して、Apply & Restart ボタンをクリックして反映して下さい。
+
+<img width="245" alt="docker-1" src="https://user-images.githubusercontent.com/41992406/60310263-0a138280-998d-11e9-8a64-fe98b3c7ad2a.png">
+
+<img width="735" alt="docker-2" src="https://user-images.githubusercontent.com/41992406/60310266-0bdd4600-998d-11e9-9b5b-61352d1cd798.png">
+
+
+<img width="498" alt="docker-3" src="https://user-images.githubusercontent.com/41992406/60310270-0da70980-998d-11e9-8803-f05313155a69.png">
+
+
+
+
+3. 競合するポートを閉鎖
