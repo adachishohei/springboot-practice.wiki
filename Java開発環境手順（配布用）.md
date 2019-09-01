@@ -207,6 +207,12 @@ Preferences > Editor > Inspections > Java > Code style issues > 'if' statement m
 
 **これは、各プロジェクト毎に設定する**
 
+### DevToolsとは
+
+DevToolsとは、簡単に言うと、開発環境でのコードの変更をキャッチし、自動でアプリケーションの再実行してくれるツールのことです(自動で、アプリケーションの再起動をするのは、動いている状態の時だけです。初回起動では、起動しません)
+
+下にある、参考文献を読んでおくことをお勧めします
+
 pom.xml に spring-boot-devtools を追加
 ```
 <dependency>
@@ -229,6 +235,10 @@ Preferences -> Compiler -> Build project automatically にチェックを入れ�
 ```
 Shift+Command+Aでregistryを選択したうえで、compiler.automake.allow.when.app.running にチェックを入れ有効にする
 ```
+
+[DevTools 公式](https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-devtools.html)
+
+[DevTools参考記事](http://blog.enjoyxstudy.com/entry/2017/01/08/000000)
 
 ## その他、開発で便利なアプリ・ツール類
 
